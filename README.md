@@ -47,12 +47,6 @@ IAN aims to become more than a coding assistant: an intelligent engineering comp
 
 IAN is currently in early development.
 
-## Acknowledgments
-
-Inspired by MobiAI-Core by AristiDevs and the open-source AI development community.
-
-https://github.com/ArisGuimera/MobiAI-Core
-
 ---
 
 IAN — Your AI Mobile Engineer.
